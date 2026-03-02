@@ -1,0 +1,10 @@
+#!/bin/bash
+read -p  "enter a string:" str
+clean_str=$(echo "$str" | tr -d '' | tr '[:upper:]' '[:lower:]')
+rev_str=$(echo "$clean_str" | rev)
+if [ "$clean_str" == "$rev_str" ];then
+	echo "\"$str\" is palindrome"
+else
+	echo "\"$str\" is not a palindrome"
+fi
+

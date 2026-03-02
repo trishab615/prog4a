@@ -1,0 +1,9 @@
+Package: nam
+Version: 1.14
+Section: base
+Priority: optional
+Architecture: amd64
+Depends:
+Installed-Size: 2400
+Maintainer: Jerry Donut <jerry@donut.com>
+Description: No description

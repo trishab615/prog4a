@@ -1,0 +1,24 @@
+logrotate state -- version 2
+"/home/admin1/.cache/upstart/indicator-session.log" 2025-10-29-11:4:6
+"/home/admin1/.cache/upstart/*.log" 2025-6-29-7:0:0
+"/home/admin1/.cache/upstart/ssh-agent.log" 2026-3-2-15:9:4
+"/home/admin1/.cache/upstart/update-notifier-cds.log" 2025-6-25-9:41:56
+"/home/admin1/.cache/upstart/gnome-keyring-ssh.log" 2026-3-2-15:9:4
+"/home/admin1/.cache/upstart/unity-settings-daemon.log" 2026-3-2-15:9:4
+"/home/admin1/.cache/upstart/update-notifier-crash-_var_crash__usr_bin_ibus-daemon.1000.crash.log" 2025-11-15-11:14:7
+"/home/admin1/.cache/upstart/window-stack-bridge.log" 2026-3-2-15:9:4
+"/home/admin1/.cache/upstart/gpg-agent.log" 2026-3-2-15:9:4
+"/home/admin1/.cache/upstart/bamfdaemon.log" 2026-2-12-11:54:53
+"/home/admin1/.cache/upstart/upstart-event-bridge.log" 2026-3-2-15:9:4
+"/home/admin1/.cache/upstart/unity7.log" 2026-3-2-15:9:4
+"/home/admin1/.cache/upstart/update-notifier-crash-_var_crash__usr_share_apport_apport-gtk.1000.crash.log" 2025-12-11-14:16:54
+"/home/admin1/.cache/upstart/indicator-keyboard.log" 2025-10-27-11:8:46
+"/home/admin1/.cache/upstart/hud.log" 2026-3-2-15:9:4
+"/home/admin1/.cache/upstart/indicator-sound.log" 2026-3-2-15:9:4
+"/home/admin1/.cache/upstart/update-notifier-crash-_var_crash__usr_bin_gedit.1000.crash.log" 2025-12-11-14:16:54
+"/home/admin1/.cache/upstart/update-notifier-release.log" 2026-3-2-15:9:4
+"/home/admin1/.cache/upstart/unity-panel-service-lockscreen.log" 2025-12-10-11:14:33
+"/home/admin1/.cache/upstart/dbus.log" 2026-3-2-15:9:4
+"/home/admin1/.cache/upstart/update-notifier-crash-_var_crash__usr_bin_nam.1000.crash.log" 2025-6-27-6:18:53
+"/home/admin1/.cache/upstart/indicator-printers.log" 2025-10-27-11:8:46
+"/home/admin1/.cache/upstart/unity-panel-service.log" 2026-3-2-15:9:4

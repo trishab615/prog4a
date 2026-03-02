@@ -1,0 +1,11 @@
+8
+
+https://www.googletagmanager.com/static/service_worker
+https://www.googletagmanager.com/static/service_worker/5c20/sw.js?origin=https%3A%2F%2Fgemini.google.com
+false
+{e05da547-1797-4aaf-ad8d-686dc13496cf}
+1
+1766991495036792
+1766991495082210
+1766991487322088
+#

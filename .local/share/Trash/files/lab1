@@ -1,0 +1,57 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <conio.h>
+int merge(int n,i,j,low,high);
+{
+int mid;
+mid=low+(high-low)/2;
+while(a[i]<mid && a[i]<high)
+{
+a[i]>a[j];
+count++;
+}
+while(a[j]<mid && a[j]<low)
+{
+a[j]>a[i];
+}
+if (a[i]>a[j])
+{
+count++;
+else
+i--
+}
+void mergesort(int high,int low,n, mid)
+{
+if(n==-1)
+{
+printf("array is empty");
+}
+else
+{
+mergesort(n,low,mid);
+mergesort(low+1,mid,n);
+mergesort(high-1,mid,n);
+}
+}
+int main(int i,n,j,low,high,mid)
+{
+printf("enter the no of elements");
+scanf("%d",&n);
+printf("enter the elements");
+for(i=1;i<=n;i++)
+{
+scanf("%d",&n);
+mergesort(a,i,n);
+printf("sorted elements"
+scanf("%d",&mergesort);
+}
+return 0;
+}
+}
+
+
+
+
+
+
+
